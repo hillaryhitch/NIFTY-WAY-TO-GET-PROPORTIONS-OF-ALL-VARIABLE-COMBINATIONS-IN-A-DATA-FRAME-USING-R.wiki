@@ -7,7 +7,7 @@ test34=combn_test[1:10,]
 ##Loop through the columns to create column and value concatinations
 
 for(i in colnames(test[,2:3])) {
-  test[,i] = paste0(colnames(test[,i]),"_",test[[i]])  ###it is [[]] and not red i
+  test[,i] = paste0(colnames(test[,i]),"_",test[[i]])  ###it is [[]] with I in it and not red i
 }
 
 View(test)
